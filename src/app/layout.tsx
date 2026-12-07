@@ -223,6 +223,12 @@ export default function RootLayout({
             />
           </LocaleProvider>
         </ThemeProvider>
+        {/* Cloudflare Web Analytics. type=module is deferred and does not block rendering. */}
+        <script
+          type="module"
+          src="https://static.cloudflareinsights.com/beacon.min.js"
+          data-cf-beacon='{"token": "934caa13e4b74f929f5db88932a4ed0a"}'
+        />
       </body>
     </html>
   );
