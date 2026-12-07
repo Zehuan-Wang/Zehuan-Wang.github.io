@@ -223,9 +223,9 @@ export default function RootLayout({
             />
           </LocaleProvider>
         </ThemeProvider>
-        {/* Cloudflare Web Analytics. type=module is deferred and does not block rendering. */}
+        {/* Cloudflare Web Analytics. defer keeps this off the critical path. */}
         <script
-          type="module"
+          defer
           src="https://static.cloudflareinsights.com/beacon.min.js"
           data-cf-beacon='{"token": "934caa13e4b74f929f5db88932a4ed0a"}'
         />
